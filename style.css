@@ -1,0 +1,21 @@
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 0 20px;
+  color: #222;
+}
+h1 {
+  color: #1a56db;
+}
+section {
+  margin-top: 30px;
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 10px;
+}
+a {
+  color: #1a56db;
+  font-weight: bold;
+}
